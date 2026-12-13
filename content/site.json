@@ -9,9 +9,9 @@
   "about": {
     "displayName": "JulianHe",
     "bio": "CTF Player · Security Researcher · Builder",
-    "avatar": "https://a1.boltp.com/2026/07/22/6a602c9a45847.jpg",
+    "avatar": "https://a1.boltp.com/2026/12/13/6b1e536cb1e79.png",
     "location": "北京",
-    "website": "https://julianhe.github.io",
+    "website": "https://julianhe101.github.io",
     "github": "https://github.com/julianhe101",
     "email": "2551357985@qq.com",
     "skills": [
@@ -69,8 +69,8 @@
     "repo": "julianhe101/julianhe101.github.io",
     "branch": "main",
     "cname": "",
-    "token": "",
     "deployHistory": [
+      "2026-08-16 17:41",
       "2026-08-16 16:37",
       "2026-08-11 11:03",
       "2026-08-11 10:52",
@@ -89,13 +89,13 @@
       "2026-07-28 10:29",
       "2026-07-28 10:05",
       "2026-07-28 09:59",
-      "2026-07-28 09:55",
-      "2026-07-28 09:37"
+      "2026-07-28 09:55"
     ],
-    "lastDeploy": "2026-08-16 16:37"
+    "lastDeploy": "2026-08-16 17:41",
+    "token": ""
   },
   "footer": {
-    "quote": "慢工出细活，欲速则一坨",
+    "quote": "我会等冬的雪融化 蒲扇里的夏",
     "showPoweredBy": true
   },
   "music": {
