@@ -59,6 +59,7 @@
     }
   ],
   "theme": {
+    "readingTheme": "gongwen",
     "accent": "#78c851",
     "fontScale": "100",
     "layout": "centered",
